@@ -16,4 +16,4 @@ open to suggestions and contributions.
 All source-code is provided under the terms of
 [the MIT license](https://github.com/binyamin/http-error/blob/main/LICENSE).
 
-Copyright 2025 Binyamin Aron Green.
+Copyright 2026 Binyamin Aron Green.
