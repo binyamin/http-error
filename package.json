@@ -13,9 +13,9 @@
 		"fmt": "biome format --write"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "1.9.4",
-		"@size-limit/preset-small-lib": "^12.1.0",
-		"size-limit": "^11.2.0"
+		"@biomejs/biome": "2.5.5",
+		"@size-limit/preset-small-lib": "^13.0.1",
+		"size-limit": "^13.0.1"
 	},
 	"repository": {
 		"type": "git",

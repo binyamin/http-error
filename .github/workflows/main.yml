@@ -1,4 +1,4 @@
-name: Lint
+name: Lint & Test
 
 on:
   push:
@@ -14,15 +14,19 @@ jobs:
     # Skip if commit contains "skip-ci"
     if: "!contains(github.event.head_commit.message, 'skip-ci')"
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Setup PNPM
         uses: pnpm/action-setup@v6
         with:
           version: latest
-      - name: Setup Node v22
-        uses: actions/setup-node@v4
+      - name: Setup Node.js LTS
+        uses: actions/setup-node@v7
         with:
           node-version: lts/*
           cache: pnpm
-      - run: pnpm ci
-      - run: pnpm lint:ci
+      - name: Install dependencies
+        run: pnpm ci
+      - name: Lint files
+        run: pnpm lint:ci
+      - name: Run tests
+        run: pnpm test --if-present
