@@ -1,7 +1,7 @@
 import {
+	type ErrorStatus,
 	isClientErrorStatus,
 	STATUS_TEXT,
-	type ErrorStatus,
 	type StatusText,
 } from './status.ts';
 
