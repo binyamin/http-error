@@ -1,9 +1,8 @@
 {
 	"compilerOptions": {
-		"types": [],
-		"lib": ["ES2022"],
-		"module": "ES2022",
-		"target": "ES2022",
+		"lib": ["ESNext"],
+		"module": "ESNext",
+		"target": "ESNext",
 		"moduleResolution": "Bundler",
 		"noEmit": true,
 		"allowImportingTsExtensions": true,
@@ -13,7 +12,6 @@
 		"strict": true,
 		"forceConsistentCasingInFileNames": true,
 		"skipLibCheck": true,
-		"downlevelIteration": true,
 		"allowSyntheticDefaultImports": true
 	}
 }
