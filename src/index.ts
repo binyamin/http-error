@@ -1,3 +1,17 @@
+/**
+ * An HTTP error class for JavaScript runtimes.
+ *
+ * @example
+ * ```js
+ * import { HttpError } from '@binyamin/http-error';
+ *
+ * app.get('/foo', () => {
+ * 	throw new HttpError(404);
+ * });
+ * ```
+ * @module
+ */
+
 import {
 	type ErrorStatus,
 	isClientErrorStatus,
@@ -6,6 +20,10 @@ import {
 } from './status.ts';
 
 export interface HttpErrorOptions extends ErrorOptions {
+	/**
+	 * Whether the error details should be visible to end-users.
+	 * By default, this value is `false` if {@linkcode HttpError} is a server error (5xx).
+	 */
 	expose?: boolean;
 	data?: Record<string, unknown>;
 }
@@ -46,7 +64,7 @@ export class HttpError extends Error {
 	/**
 	 * Whether the error details should be visible to end-users.
 	 *
-	 * By default, the value is `false` when {@linkcode status} is a server (5xx) error.
+	 * @see {@linkcode HttpErrorOptions['expose']}
 	 */
 	get expose(): boolean {
 		return this.#expose;
